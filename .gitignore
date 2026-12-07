@@ -5,7 +5,7 @@ dist/
 *.tsbuildinfo
 
 # Dados locais, ferramentas, exportações e downloads
-data/
+/data/
 tools/
 Exports_GuitarPro/
 Tabs_Baixadas/

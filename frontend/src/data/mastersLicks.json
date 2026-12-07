@@ -1,0 +1,5662 @@
+[
+  {
+    "id": "ex_spider",
+    "cat": "Aquecimento",
+    "artist": "John Petrucci / Mecânica",
+    "level": "Básico → Pro",
+    "bpm": 96,
+    "bpmTarget": "80 / 115 / 145 BPM",
+    "baseRoot": 0,
+    "title": "Spider Cromático & Independência (1-2-3-4 / 1-3-2-4)",
+    "scaleTag": "Cromática • Sincronia das 2 Mãos",
+    "focus": "Relaxamento de punho, economia de movimento e independência absoluta entre os dedos 1-2-3-4.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 6,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 6,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 5,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 5,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_eco_3nps",
+    "cat": "Palhetada",
+    "artist": "Frank Gambale / AppliedGT",
+    "level": "Intermediário → Pro",
+    "bpm": 112,
+    "bpmTarget": "90 / 130 / 170 BPM",
+    "baseRoot": 0,
+    "title": "Palhetada Econômica 3 Notas/Corda (Subida ↓↑↓ → ↓↑↓)",
+    "scaleTag": "Escala Maior (Jônio) 3-NPS • ∏↓ / ∨↑",
+    "focus": "Aproveita a gravidade na troca de corda (↓↑↓ → ↓↑↓ subindo e ↑↓↑ → ↑↓↑ descendo).",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 6,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 5,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_alt_inside",
+    "cat": "Palhetada",
+    "artist": "AppliedGT / Troy Grady",
+    "level": "Intermediário",
+    "bpm": 110,
+    "bpmTarget": "90 / 125 / 160 BPM",
+    "baseRoot": 9,
+    "title": "Palhetada Alternada Interna (Inside Picking entre Cordas 3 e 2)",
+    "scaleTag": "Precisão Mecânica • Palhetada Interna",
+    "focus": "Troca interna (↑ na corda 3 seguido de ↓ na corda 2) com mínimo movimento de punho.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_alt_outside",
+    "cat": "Palhetada",
+    "artist": "AppliedGT / Paul Gilbert",
+    "level": "Intermediário",
+    "bpm": 115,
+    "bpmTarget": "95 / 130 / 168 BPM",
+    "baseRoot": 9,
+    "title": "Palhetada Alternada Externa (Outside Picking)",
+    "scaleTag": "Ataque Externo ↓ na 3ª e ↑ na 2ª",
+    "focus": "Ataque firme pelo lado de fora do par de cordas para fluidez e volume uniforme.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_skip_gilbert",
+    "cat": "Arpejos",
+    "artist": "Paul Gilbert",
+    "level": "Avançado",
+    "bpm": 120,
+    "bpmTarget": "98 / 132 / 168 BPM",
+    "baseRoot": 9,
+    "title": "Salto de Cordas: Arpejos Abertos em 3 Cordas (Estilo Paul Gilbert)",
+    "scaleTag": "Arpejos Am → G • Cordas 5, 3 e 1",
+    "focus": "Substitui o sweep vertical por saltos limpos com ligados nas cordas 5, 3 e 1.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 17
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 5,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_caged_5",
+    "cat": "Arpejos",
+    "artist": "AppliedGT / CAGED",
+    "level": "Intermediário",
+    "bpm": 100,
+    "bpmTarget": "85 / 115 / 140 BPM",
+    "baseRoot": 0,
+    "title": "Navegação CAGED: Dó Maior Conectado nas 5 Regiões (C → A → G → E → D)",
+    "scaleTag": "Dó Maior (Jônio) • Braço Horizontal",
+    "focus": "Percorre o acorde/arpejo de Dó Maior da casa 1 até a casa 13 sem perder o centro tonal.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 2
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 1
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 5,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_triads_melody",
+    "cat": "Blues",
+    "artist": "AppliedGT / Expressão",
+    "level": "Intermediário",
+    "bpm": 94,
+    "bpmTarget": "80 / 104 / 124 BPM",
+    "baseRoot": 0,
+    "title": "Tríades em Solos: Conectando Am → F → C → G com Notas-Alvo",
+    "scaleTag": "Dó Maior / Lá Menor • Cordas 3-2-1",
+    "focus": "Transforma tríades simples em melodias cantáveis com slides de aproximação e vibrato.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ex_4nps_holdsworth",
+    "cat": "Legato",
+    "artist": "Allan Holdsworth",
+    "level": "Avançado",
+    "bpm": 115,
+    "bpmTarget": "95 / 130 / 165 BPM",
+    "baseRoot": 0,
+    "title": "Ligados Líquidos 4 Notas por Corda (4-NPS Holdsworth)",
+    "scaleTag": "Dó Maior 4-NPS • 1 Palhetada ↓ + 3 Hammer-ons",
+    "focus": "Abertura elástica da mão esquerda com timbre fluido de saxofone.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 5,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 5,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 5,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_bb_sweet16",
+    "cat": "Blues",
+    "artist": "B.B. King",
+    "level": "Intermediário",
+    "bpm": 78,
+    "bpmTarget": "68 / 82 / 96 BPM",
+    "baseRoot": 9,
+    "title": "B.B. King — Frase \"Sweet 16\" no B.B. Box (Stinger + Vibrato Borboleta)",
+    "scaleTag": "B.B. Box (Penta Maior + b3)",
+    "focus": "Ataque incisivo na tônica aguda (stinger), bend de 1 tom e vibrato borboleta largo.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "1/2",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 3,
+            "f": 11
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_srv_texas",
+    "cat": "Blues",
+    "artist": "Stevie Ray Vaughan",
+    "level": "Avançado",
+    "bpm": 118,
+    "bpmTarget": "95 / 118 / 138 BPM",
+    "baseRoot": 4,
+    "title": "Stevie Ray Vaughan — Texas Shuffle Explosivo + Rake & Corda Solta",
+    "scaleTag": "Mi Blues Menor • Ataque Pesado",
+    "focus": "Palhetada agressiva com rake abafado, descida veloz e pull-off na corda Mi solta.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "1/2",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 6,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 2
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 2
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 6,
+            "f": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_albert_king",
+    "cat": "Blues",
+    "artist": "Albert King",
+    "level": "Intermediário",
+    "bpm": 74,
+    "bpmTarget": "66 / 78 / 90 BPM",
+    "baseRoot": 9,
+    "title": "Albert King — Super Bend Dramático (1,5 Tom na Caixa Alta)",
+    "scaleTag": "Box 2 / Albert Box • Micro-Bends",
+    "focus": "Estique a b3 na 2ª corda em 1 tom e 1,5 tom sustentando a tensão antes de resolver.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_gary_moore",
+    "cat": "Blues",
+    "artist": "Gary Moore",
+    "level": "Intermediário",
+    "bpm": 72,
+    "bpmTarget": "64 / 76 / 88 BPM",
+    "baseRoot": 9,
+    "title": "Gary Moore — Sustain Infinito & Clímax Emotivo (Still Got The Blues)",
+    "scaleTag": "Lá Menor Natural • Bends Cantados",
+    "focus": "Frase sobre 9ª → b3 → 4 → 5 com bends afinados e vibrato crescente.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_john_mayer",
+    "cat": "Blues",
+    "artist": "John Mayer",
+    "level": "Intermediário",
+    "bpm": 84,
+    "bpmTarget": "72 / 86 / 100 BPM",
+    "baseRoot": 9,
+    "title": "John Mayer — Slow Blues Moderno (Double-Stops, Sextas & Slides)",
+    "scaleTag": "Pentatônica Híbrida • Dinâmica de Dedos",
+    "focus": "Slides elegantes em terças/sextas e bends curtos expressivos.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          },
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_page_stairway",
+    "cat": "Rock",
+    "artist": "Jimmy Page",
+    "level": "Intermediário",
+    "bpm": 108,
+    "bpmTarget": "90 / 112 / 132 BPM",
+    "baseRoot": 9,
+    "title": "Jimmy Page — Sequência Pentatônica Veloz de Clímax (Led Zeppelin)",
+    "scaleTag": "Pentatônica Menor • Repetição Hipnótica",
+    "focus": "Padrão cíclico de bend na 2ª corda seguido de pull-off veloz na 1ª corda.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_gilmour_numb",
+    "cat": "Rock",
+    "artist": "David Gilmour",
+    "level": "Intermediário",
+    "bpm": 66,
+    "bpmTarget": "60 / 68 / 76 BPM",
+    "baseRoot": 11,
+    "title": "David Gilmour — Pre-Bend, Release & Tríade Épica (Pink Floyd)",
+    "scaleTag": "Si Menor Natural • Controle de Bend",
+    "focus": "Respiração entre frases e precisão absoluta na afinação do bend de 1 tom.",
+    "beats": [
+      {
+        "dur": "4",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "2",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_angus_acdc",
+    "cat": "Rock",
+    "artist": "Angus Young",
+    "level": "Básico → Pro",
+    "bpm": 124,
+    "bpmTarget": "105 / 126 / 145 BPM",
+    "baseRoot": 9,
+    "title": "Angus Young — Hard Rock Híbrido (b3 → 3 Maior + Energia de Palco)",
+    "scaleTag": "Lá Mixolídio / Blues-Rock",
+    "focus": "Palhetada firme alternando terça menor e maior sobre riffs A5/D5/G5.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "full",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_brian_may",
+    "cat": "Rock",
+    "artist": "Brian May",
+    "level": "Intermediário",
+    "bpm": 92,
+    "bpmTarget": "80 / 94 / 108 BPM",
+    "baseRoot": 7,
+    "title": "Brian May — Melodia Orquestral & Bend na Sensível (Queen)",
+    "scaleTag": "Sol Maior (Jônio) • Fraseado Operático",
+    "focus": "Bend de meio tom do 7º grau (F#) para a tônica (G) com sustain limpo.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "1/2",
+        "notes": [
+          {
+            "s": 1,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_evh_tap",
+    "cat": "Metal",
+    "artist": "Eddie Van Halen",
+    "level": "Avançado",
+    "bpm": 132,
+    "bpmTarget": "105 / 132 / 160 BPM",
+    "baseRoot": 9,
+    "title": "Eddie Van Halen — Cascata de Tapping em Tríades (Am → G → F → E)",
+    "scaleTag": "Lá Menor • Tapping Mão Direita (T)",
+    "focus": "Tapping (T) seguido de Pull-off para indicador e Hammer-on com mindinho na 2ª corda.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "T",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "T",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "T",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "T",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "T",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 1
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_randy_rhoads",
+    "cat": "Metal",
+    "artist": "Randy Rhoads / Synyster",
+    "level": "Avançado",
+    "bpm": 128,
+    "bpmTarget": "100 / 128 / 152 BPM",
+    "baseRoot": 9,
+    "title": "Randy Rhoads / Synyster — Menor Harmônica & Arpejo Diminuto Descendente",
+    "scaleTag": "Lá Menor Harmônica & Diminuto °7",
+    "focus": "Palhetada alternada rigorosa + descida simétrica diminuta resolvendo na tônica.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 16
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_malmsteen",
+    "cat": "Metal",
+    "artist": "Yngwie Malmsteen",
+    "level": "Avançado",
+    "bpm": 136,
+    "bpmTarget": "105 / 136 / 168 BPM",
+    "baseRoot": 9,
+    "title": "Yngwie Malmsteen — Pedal Tone Neoclássico em Lá Menor Harmônica",
+    "scaleTag": "1ª Corda Horizontal • ∏↓ / ∨↑",
+    "focus": "Nota pedal Mi (casa 12) intercalada entre cada grau descendente da Menor Harmônica.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_petrucci",
+    "cat": "Metal",
+    "artist": "John Petrucci",
+    "level": "Avançado",
+    "bpm": 126,
+    "bpmTarget": "100 / 128 / 160 BPM",
+    "baseRoot": 4,
+    "title": "John Petrucci — Grupos de 6 Notas (Sextinas 3-NPS em Mi Menor)",
+    "scaleTag": "Mi Menor 3-NPS • Palhetada Cirúrgica",
+    "focus": "Acentue a 1ª nota de cada grupo de 6 semicolcheias para o som progressivo do Dream Theater.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 11
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 11
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_kiko",
+    "cat": "Metal",
+    "artist": "Kiko Loureiro",
+    "level": "Avançado",
+    "bpm": 124,
+    "bpmTarget": "98 / 124 / 150 BPM",
+    "baseRoot": 9,
+    "title": "Kiko Loureiro — Arpejo Am9 com Salto de Cordas & Tapping Melódico",
+    "scaleTag": "Arpejo Am9 • Fusion-Metal Brasileiro",
+    "focus": "Une a cor da 9ª (Si) com salto da 4ª corda e tapping melódico na casa 19.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 5,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 16
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "T",
+        "notes": [
+          {
+            "s": 1,
+            "f": 19
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 16
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_joe_pass_251",
+    "cat": "Jazz",
+    "artist": "Joe Pass",
+    "level": "Avançado",
+    "bpm": 128,
+    "bpmTarget": "100 / 130 / 160 BPM",
+    "baseRoot": 0,
+    "title": "Joe Pass — Frase Bebop ii–V–I com Enclosures (Dm7 → G7alt → Cmaj7)",
+    "scaleTag": "Dó Maior • Dórico → Alterada → Jônio",
+    "focus": "Cercamento cromático (enclosure) das notas-guia (3ª e 7ª) de cada acorde.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_wes_octaves",
+    "cat": "Jazz",
+    "artist": "Wes Montgomery",
+    "level": "Intermediário",
+    "bpm": 120,
+    "bpmTarget": "95 / 122 / 145 BPM",
+    "baseRoot": 9,
+    "title": "Wes Montgomery — Fraseado Swing em Oitavas (Polegar)",
+    "scaleTag": "Lá Dórico • Oitavas Cordas 5-3 e 4-2",
+    "focus": "Abafe a corda do meio com o dedo indicador e ataque as duas notas da oitava juntas.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          },
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 10
+          },
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          },
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          },
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 12
+          },
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 4,
+            "f": 14
+          },
+          {
+            "s": 2,
+            "f": 17
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 12
+          },
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          },
+          {
+            "s": 2,
+            "f": 13
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          },
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_pat_metheny",
+    "cat": "Jazz",
+    "artist": "Pat Metheny",
+    "level": "Avançado",
+    "bpm": 112,
+    "bpmTarget": "90 / 115 / 138 BPM",
+    "baseRoot": 0,
+    "title": "Pat Metheny — Frase Lídia Moderna (Tríade de D sobre Cmaj7#11)",
+    "scaleTag": "Dó Lídio (#11) • Upper Structures",
+    "focus": "Sobrepõe a tríade de Ré Maior (9ª, #11, 13ª) sobre Dó Maior com 7ª Maior.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 4,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 11
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 1,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 11
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_django",
+    "cat": "Jazz",
+    "artist": "Django Reinhardt",
+    "level": "Avançado",
+    "bpm": 148,
+    "bpmTarget": "115 / 148 / 185 BPM",
+    "baseRoot": 9,
+    "title": "Django Reinhardt — Gypsy Jazz Swing (Am6 + Diminuto Deslizante)",
+    "scaleTag": "Lá Menor 6 & °7 • Rest-Stroke",
+    "focus": "Palhetada apoiada para baixo + arpejo diminuto simétrico subindo de 3 em 3 casas.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 1,
+            "f": 11
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_guthrie",
+    "cat": "Fusion",
+    "artist": "Guthrie Govan",
+    "level": "Avançado",
+    "bpm": 116,
+    "bpmTarget": "92 / 118 / 142 BPM",
+    "baseRoot": 9,
+    "title": "Guthrie Govan — Frase Fusion Dórica com Cromatismos & Slides",
+    "scaleTag": "Lá Dórico + Cromatismos • Dinâmica",
+    "focus": "Ligados fluidos, passagem cromática entre 4ª e 5ª e pouso na 6ª Maior Dórica.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 4,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_eric_johnson",
+    "cat": "Fusion",
+    "artist": "Eric Johnson",
+    "level": "Avançado",
+    "bpm": 122,
+    "bpmTarget": "96 / 122 / 148 BPM",
+    "baseRoot": 7,
+    "title": "Eric Johnson — Cascata Pentatônica em Grupos de 5 (Cliffs of Dover)",
+    "scaleTag": "Sol Pentatônica Maior • Grupos de 5",
+    "focus": "5 notas descendentes com palhetada econômica e timbre limpo tipo violino.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 15
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 14
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 5,
+            "f": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_scott_henderson",
+    "cat": "Fusion",
+    "artist": "Scott Henderson",
+    "level": "Avançado",
+    "bpm": 108,
+    "bpmTarget": "88 / 110 / 132 BPM",
+    "baseRoot": 9,
+    "title": "Scott Henderson — Blues-Fusion Outside (Alterada → Inside)",
+    "scaleTag": "Lá Alterada → Resolução em D9",
+    "focus": "Cria tensão alterada (b9/#9) e resolve exatamente na 3ª Maior (F#) do acorde IV.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 1,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_asato_neosoul",
+    "cat": "Neo-Soul",
+    "artist": "Mateus Asato",
+    "level": "Intermediário → Pro",
+    "bpm": 82,
+    "bpmTarget": "70 / 84 / 96 BPM",
+    "baseRoot": 9,
+    "title": "Mateus Asato — Acorde-Melodia Neo-Soul (Am9 → Double-Stops + 9ª)",
+    "scaleTag": "Lá Menor 9 / Dó Maior • Polifonia Limpa",
+    "focus": "Deixe os graves soando enquanto ornamenta a melodia aguda com hammer-ons em pares de cordas.",
+    "beats": [
+      {
+        "dur": "4",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 5
+          },
+          {
+            "s": 4,
+            "f": 5
+          },
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          },
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "2",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 5,
+            "f": 3
+          },
+          {
+            "s": 4,
+            "f": 5
+          },
+          {
+            "s": 3,
+            "f": 4
+          },
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_gospel_chops",
+    "cat": "Neo-Soul",
+    "artist": "Isaiah Sharkey (Gospel)",
+    "level": "Avançado",
+    "bpm": 88,
+    "bpmTarget": "76 / 90 / 104 BPM",
+    "baseRoot": 0,
+    "title": "Gospel Chops / R&B — Turnaround com Slides Cromáticos de Acordes",
+    "scaleTag": "Dó Maior (Am9 → D13 → Dm9 → G13b9 → Cmaj9)",
+    "focus": "Acordes rootless conectados por aproximação cromática suave.",
+    "beats": [
+      {
+        "dur": "4",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 5
+          },
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 4,
+            "f": 4
+          },
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          },
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          },
+          {
+            "s": 3,
+            "f": 4
+          },
+          {
+            "s": 2,
+            "f": 4
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 4,
+            "f": 2
+          },
+          {
+            "s": 3,
+            "f": 4
+          },
+          {
+            "s": 2,
+            "f": 3
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "2",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 5,
+            "f": 3
+          },
+          {
+            "s": 4,
+            "f": 2
+          },
+          {
+            "s": 3,
+            "f": 4
+          },
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_tim_henson",
+    "cat": "Neo-Soul",
+    "artist": "Tim Henson (Polyphia)",
+    "level": "Avançado",
+    "bpm": 118,
+    "bpmTarget": "95 / 118 / 138 BPM",
+    "baseRoot": 4,
+    "title": "Tim Henson — Harmônicos Naturais (Casa 12/7) & Slide Moderno",
+    "scaleTag": "Mi Menor • Harmônicos + Híbrida",
+    "focus": "Harmônicos cristalinos sobre os trastes 12 e 7 intercalados com notas presas.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "nh",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "nh",
+        "notes": [
+          {
+            "s": 2,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "nh",
+        "notes": [
+          {
+            "s": 3,
+            "f": 12
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "/",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "nh",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "nh",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 2,
+            "f": 10
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "nh",
+        "notes": [
+          {
+            "s": 1,
+            "f": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_nile_rodgers",
+    "cat": "Funk",
+    "artist": "Nile Rodgers",
+    "level": "Intermediário",
+    "bpm": 112,
+    "bpmTarget": "96 / 114 / 126 BPM",
+    "baseRoot": 9,
+    "title": "Nile Rodgers — Levada Funk \"Chucking\" em Tríades Agudas (Am7 → D9)",
+    "scaleTag": "Lá Dórico • Semicolcheias Constantes",
+    "focus": "Punho direito em pêndulo constante (↓↑↓↑), pressionando apenas nos acentos.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "PM",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 8
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "PM",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 7
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "PM",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          },
+          {
+            "s": 2,
+            "f": 7
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          },
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_cory_wong",
+    "cat": "Funk",
+    "artist": "Cory Wong",
+    "level": "Avançado",
+    "bpm": 116,
+    "bpmTarget": "98 / 118 / 132 BPM",
+    "baseRoot": 4,
+    "title": "Cory Wong — Groove Percussivo em Double-Stops & Acorde E9",
+    "scaleTag": "Mi Mixolídio / Dórico • Staccato",
+    "focus": "Acentos secos nos contratempos de semicolcheia com som limpo comprimido.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 6
+          },
+          {
+            "s": 3,
+            "f": 7
+          },
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "PM",
+        "notes": [
+          {
+            "s": 4,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          },
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 9
+          },
+          {
+            "s": 2,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "PM",
+        "notes": [
+          {
+            "s": 3,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 9
+          },
+          {
+            "s": 1,
+            "f": 9
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 7
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 6
+          },
+          {
+            "s": 3,
+            "f": 7
+          },
+          {
+            "s": 2,
+            "f": 7
+          },
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 4,
+            "f": 6
+          },
+          {
+            "s": 3,
+            "f": 7
+          },
+          {
+            "s": 2,
+            "f": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_brent_mason",
+    "cat": "Country",
+    "artist": "Brent Mason / Paisley",
+    "level": "Avançado",
+    "bpm": 126,
+    "bpmTarget": "100 / 128 / 155 BPM",
+    "baseRoot": 7,
+    "title": "Country Chicken Pickin’ — Palhetada Híbrida & Cordas Soltas",
+    "scaleTag": "Sol Mixolídio + b3→3 • Dedo Médio",
+    "focus": "Puxe as cordas agudas com o dedo médio direito criando o estalo clássico Telecaster.",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 2,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 2
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 3,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 4,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 4,
+            "f": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_baden_bossa",
+    "cat": "Brasileira",
+    "artist": "Baden Powell / João Gilberto",
+    "level": "Intermediário",
+    "bpm": 118,
+    "bpmTarget": "96 / 120 / 136 BPM",
+    "baseRoot": 0,
+    "title": "Bossa Nova & Samba-Jazz — Cadência ii–V–I (Dm9 → G13b9 → C6/9)",
+    "scaleTag": "Dó Maior • Harmonia Brasileira & Síncope",
+    "focus": "Baixo firme no polegar nos tempos 1 e 3 enquanto os dedos puxam a síncope carioca.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          },
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          },
+          {
+            "s": 3,
+            "f": 5
+          },
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 5,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          },
+          {
+            "s": 3,
+            "f": 4
+          },
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          },
+          {
+            "s": 3,
+            "f": 4
+          },
+          {
+            "s": 2,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 6,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 5,
+            "f": 3
+          },
+          {
+            "s": 4,
+            "f": 2
+          },
+          {
+            "s": 3,
+            "f": 2
+          },
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_toninho_horta",
+    "cat": "Brasileira",
+    "artist": "Toninho Horta / Delmiro",
+    "level": "Avançado",
+    "bpm": 112,
+    "bpmTarget": "90 / 114 / 132 BPM",
+    "baseRoot": 5,
+    "title": "Toninho Horta — Fraseado Lírico Mineiro em Fá Lídio (Maj9#11)",
+    "scaleTag": "Fá Lídio • Saltos de 6ª, 7M e #11",
+    "focus": "Frase aberta valorizando 7ª Maior e #11 com síncope mineira.",
+    "beats": [
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 4,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "p",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 6
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "h",
+        "notes": [
+          {
+            "s": 3,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "4",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lick_paco_flamenco",
+    "cat": "Flamenco",
+    "artist": "Paco de Lucía",
+    "level": "Avançado",
+    "bpm": 132,
+    "bpmTarget": "100 / 132 / 165 BPM",
+    "baseRoot": 4,
+    "title": "Paco de Lucía — Picado Veloz em Mi Frígio Dominante (Cadência Andaluza)",
+    "scaleTag": "Mi Frígio Dominante • ∏↓ / ∨↑",
+    "focus": "Destaque o intervalo exótico de 1,5 tom entre Fá (b2) e Sol# (3ª Maior).",
+    "beats": [
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 1
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 7
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 5
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 4
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 1,
+            "f": 1
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 1,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 3
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 2,
+            "f": 1
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 2,
+            "f": 0
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↓",
+        "notes": [
+          {
+            "s": 3,
+            "f": 2
+          }
+        ]
+      },
+      {
+        "dur": "16",
+        "tech": "↑",
+        "notes": [
+          {
+            "s": 3,
+            "f": 1
+          }
+        ]
+      },
+      {
+        "dur": "8",
+        "tech": "~",
+        "notes": [
+          {
+            "s": 4,
+            "f": 2
+          }
+        ]
+      }
+    ]
+  }
+]
